@@ -1,0 +1,32 @@
+# Project 1 – HTTPS from scratch
+
+A minimal HTTPS server written with the Python standard library, used to study how TLS protects HTTP traffic.
+
+## What it shows
+- Creating a self-signed TLS certificate with OpenSSL
+- Wrapping a TCP server socket with TLS (`ssl.SSLContext`, TLS 1.2 minimum)
+- A small JSON API (`/` and `/status`) that simulates a device
+- Basic request logging (timestamp, client IP, path) as a first step towards auditability
+- Comparing plain HTTP and HTTPS traffic in Wireshark
+
+## Run
+```bash
+# 1. Create a self-signed certificate (valid for "localhost")
+openssl req -x509 -newkey rsa:2048 -nodes -keyout key.pem -out cert.pem \
+  -days 365 -subj "/CN=localhost" -addext "subjectAltName=DNS:localhost"
+
+# 2. Start the server
+python https_server.py
+
+# 3. In another terminal
+curl --cacert cert.pem https://localhost:8443/status
+curl -v --cacert cert.pem https://localhost:8443/      # -v shows the TLS handshake
+```
+
+Never commit `key.pem` to GitHub (add it to `.gitignore`).
+
+## Observations
+<!-- Fill this in after the Wireshark experiment -->
+- TLS version and cipher suite negotiated:
+- Messages seen in the TLS handshake:
+- Difference between the HTTP and HTTPS captures:
