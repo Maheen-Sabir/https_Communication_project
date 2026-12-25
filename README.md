@@ -31,3 +31,4 @@ Never commit `key.pem` to GitHub (add it to `.gitignore`).
 - Messages seen in the TLS handshake:
 - Difference between the HTTP and HTTPS captures:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b4e957b-308f-4f86-bcf3-ed96a827997a" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43a72f8e-6544-42d9-93a9-3adb63354c88" />
