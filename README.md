@@ -32,3 +32,9 @@ Never commit `key.pem` to GitHub (add it to `.gitignore`).
 - Difference between the HTTP and HTTPS captures:
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9b4e957b-308f-4f86-bcf3-ed96a827997a" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/43a72f8e-6544-42d9-93a9-3adb63354c88" />
+
+HTTP V/S HTTPS:
+http communication:
+<img width="763" height="406" alt="image" src="https://github.com/user-attachments/assets/afbde1eb-7771-4f72-a2e0-52f44adb442a" />
+https communication:
+<img width="762" height="413" alt="image" src="https://github.com/user-attachments/assets/293ebc3b-acee-4f1a-a4e7-17b9198e7af2" />
