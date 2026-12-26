@@ -1,4 +1,4 @@
-# Project 1 – HTTPS from Scratch
+# Project: HTTPS from Scratch
 
 A minimal **HTTP** and **HTTPS** server built using only the **Python standard library** (`http.server`, `ssl`, `json`). This project demonstrates how **TLS** secures plain HTTP traffic, how to generate self-signed certificates with OpenSSL, and how to compare unencrypted vs. encrypted communication in Wireshark.
 
